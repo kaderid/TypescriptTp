@@ -14,6 +14,10 @@ export class TaskService {
         this.tasks = this.tasks.map(task => task.idTask === idTask ? Object.assign(Object.assign({}, task), { completed: !task.completed }) : task);
         this.saveTasks();
     }
+    updateTask(updatedTask) {
+        this.tasks = this.tasks.map(task => task.idTask === updatedTask.idTask ? updatedTask : task);
+        this.saveTasks();
+    }
     deleteTask(idTask) {
         this.tasks = this.tasks.filter(task => task.idTask !== idTask);
         this.saveTasks();

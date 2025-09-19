@@ -22,6 +22,13 @@ export class TaskService {
     );
     this.saveTasks();
   }
+  updateTask(updatedTask: Task): void {
+  this.tasks = this.tasks.map(task =>
+    task.idTask === updatedTask.idTask ? updatedTask : task
+  );
+  this.saveTasks();
+}
+
 
   deleteTask(idTask: number): void {
     this.tasks = this.tasks.filter(task => task.idTask !== idTask);

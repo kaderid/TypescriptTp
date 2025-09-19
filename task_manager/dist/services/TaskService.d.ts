@@ -5,6 +5,7 @@ export declare class TaskService {
     addTask(task: Task): void;
     getTasks(): Task[];
     toggleCompleted(idTask: number): void;
+    updateTask(updatedTask: Task): void;
     deleteTask(idTask: number): void;
     private saveTasks;
     private loadTasks;
