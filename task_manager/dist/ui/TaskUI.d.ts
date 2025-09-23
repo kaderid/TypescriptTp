@@ -4,5 +4,6 @@ export declare class TaskUI {
     private taskService;
     constructor(taskService: TaskService);
     renderTasks(): void;
+    private startEditMode;
 }
 //# sourceMappingURL=TaskUI.d.ts.map
